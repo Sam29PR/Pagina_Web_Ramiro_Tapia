@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tienda Junior FC</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="logo">
+        <div class="logo-box">
+          <iframe
+            loading="lazy"
+            src="https://www.canva.com/design/DAGzGFXQniM/ZrQxB4YnReRj4hdy2yu-HA/view?embed"
+            allowfullscreen="allowfullscreen"
+            allow="fullscreen"
+          >
+          </iframe>
+        </div>
+        <h1>Tienda Junior FC</h1>
+      </div>
+      <p>¡Viste como campeón con la ropa oficial del equipo tiburón!</p>
+    </header>
+
+    <nav>
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#productos">Productos</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+        <li><a href="#ofertas">Ofertas</a></li>
+        <li><a href="#novedades">Novedades</a></li>
+      </ul>
+    </nav>
+
+    <section class="video-section">
+      <div
+        class="video-container"
+        style="
+          position: relative;
+          width: 100%;
+          padding-bottom: 56.25%;
+          height: 0;
+          overflow: hidden;
+          border-radius: 10px;
+        "
+      >
+        <iframe
+          width="560"
+          height="315"
+          src="https://www.youtube.com/embed/2WsjtPzBzaA?si=6K8cJN6aAZUOmmVz"
+          title="YouTube video player"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen
+        ></iframe>
+      </div>
+    </section>
+
+    <div class="content">
+      <main id="inicio">
+        <h2>Bienvenidos a la Tienda Oficial</h2>
+        <p>
+          Somos distribuidores autorizados de la ropa oficial del Junior de
+          Barranquilla. Ofrecemos camisetas originales para que apoyes al equipo
+          tiburón con la mejor calidad y estilo.
+        </p>
+
+        <img
+          class="shirt"
+          src="https://fenixdeportes.com.co/cdn/shop/files/Disenosintitulo_19.png?v=1743774805"
+          alt="Camiseta oficial del Junior FC"
+        />
+
+        <p>
+          Nuestros productos son 100% originales y oficialmente licenciados por
+          el club. Disponemos de todos los tamaños para adultos y niños, con
+          envíos a toda Colombia.
+        </p>
+
+        <h3>Nuestra Historia</h3>
+        <p>
+          Desde 2024, nos dedicamos a proporcionar a los hinchas del Junior FC
+          los mejores productos oficiales. Somos apasionados por el fútbol y por
+          nuestro equipo, y nos enorgullece ofrecer solamente productos de la
+          más alta calidad.
+        </p>
+
+        <section id="productos">
+          <h2>Productos Destacados</h2>
+          <table class="tabla-productos">
+            <thead>
+              <tr>
+                <th>Producto</th>
+                <th>Descripción</th>
+                <th>Precio</th>
+                <th>Disponibilidad</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Camiseta Oficial 2025</td>
+                <td>Diseño exclusivo temporada 2025</td>
+                <td>$189.900</td>
+                <td>Disponible</td>
+              </tr>
+              <tr>
+                <td>Gorra Junior FC</td>
+                <td>Algodón premium con logo bordado</td>
+                <td>$69.900</td>
+                <td>Disponible</td>
+              </tr>
+              <tr>
+                <td>Balón Oficial</td>
+                <td>Balón profesional firmado por jugadores</td>
+                <td>$249.900</td>
+                <td>Agotado</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+
+        <section id="contacto">
+          <h2>Contáctanos</h2>
+          <form class="formulario-contacto">
+            <label for="nombre">Nombre completo:</label>
+            <input
+              type="text"
+              id="nombre"
+              name="nombre"
+              placeholder="Ingresa tu nombre completo"
+              required
+            />
+
+            <label for="correo">Correo electrónico:</label>
+            <input
+              type="email"
+              id="correo"
+              name="correo"
+              placeholder="ejemplo@correo.com"
+              required
+            />
+
+            <label for="telefono">Teléfono:</label>
+            <input
+              type="tel"
+              id="telefono"
+              name="telefono"
+              placeholder="Ej: 3001234567"
+            />
+
+            <label for="mensaje">Comentario o mensaje:</label>
+            <textarea
+              id="mensaje"
+              name="mensaje"
+              rows="5"
+              placeholder="Escribe tu mensaje aquí..."
+            ></textarea>
+
+            <button type="submit" class="btn-enviar">Enviar</button>
+          </form>
+        </section>
+      </main>
+
+      <aside>
+        <h3>Oferta Especial</h3>
+        <p>
+          No te pierdas nuestra promoción exclusiva para los primeros
+          compradores.
+        </p>
+        <span class="offer-badge">20% OFF</span>
+      </aside>
+    </div>
+
+    <footer>
+      <p>&copy; 2025 Tienda Junior FC - Todos los derechos reservados</p>
+      <div class="social-links">
+        <a href="#">Facebook</a>
+        <a href="#">Instagram</a>
+        <a href="#">Twitter</a>
+      </div>
+    </footer>
+  </body>
+</html>
